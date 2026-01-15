@@ -72,13 +72,3 @@ VALUES (1, 1, '2026-01-15', NULL);
 ```
 
 5. Use SQL queries to view borrowed books, track overdue items, or count books by genre.
-
----
-
-## 🎯 Learning Outcomes
-
-* Designed relational database schema
-* Practiced **SQL CRUD operations** (Create, Read, Update, Delete)
-* Learned **foreign key relationships** and referential integrity
-* Built queries to track borrow records and analyze data
-
